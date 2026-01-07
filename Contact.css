@@ -1,0 +1,61 @@
+
+.contact-page {
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("/unicorn.png"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+
+.contact-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+
+.contact-card {
+  position: relative;
+  z-index: 2;
+
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 50px;
+  border-radius: 22px;
+  text-align: center;
+
+  box-shadow: 0 20px 40px rgb(86, 74, 225);
+}
+
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 5px solid #ff6ec7;
+  margin-bottom: 20px;
+}
+
+
+.contact-card h1 {
+  color: #6a11cb;
+  margin-bottom: 18px;
+}
+
+.contact-card p {
+  font-size: 17px;
+  color: #1e4c69;
+  margin: 8px 0;
+}
